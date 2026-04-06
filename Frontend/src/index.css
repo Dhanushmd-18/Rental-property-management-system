@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  margin: 0;
+}
+
+:root {
+  --app-bg: #f8fafc;
+  --app-text: #0f172a;
+}
+
+:root[data-theme="dark"] {
+  --app-bg: #020617;
+  --app-text: #e2e8f0;
+}
+
+.app-shell-bg {
+  background-color: var(--app-bg);
+}
+
+.app-shell-text {
+  color: var(--app-text);
+}
